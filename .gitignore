@@ -1,0 +1,22 @@
+# Maven target folder (compiled classes, jar files, etc.)
+target/
+
+# Eclipse / IntelliJ IDEA project files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Spring Boot specific
+application.properties
+
+# If you have local environment files, exclude them
+# application-local.properties
